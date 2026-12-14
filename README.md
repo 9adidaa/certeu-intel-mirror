@@ -31,7 +31,7 @@ Cette documentation a pour objectif de fournir une référence technique sur les
 ---
 
 <!-- STATUS:START -->
-Last CI success: 2026-12-13 09:51 UTC
+Last CI success: 2026-12-14 10:22 UTC
 
 ### Validation
 | Check | Status |
